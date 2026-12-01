@@ -7,85 +7,108 @@
 <title>Jannat Restaurant</title>
 <style>
 *{margin:0;padding:0;box-sizing:border-box;scroll-behavior:smooth}
-body{font-family:Arial,sans-serif;background:#fffaf3;color:#29231e}
-header{background:#241810;color:white;padding:20px 6%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:15px}
-.logo{color:#e9b45b;font-size:25px}
-nav a{color:white;text-decoration:none;margin:10px;font-weight:bold}
-nav a:hover{color:#e9b45b}
-.hero{min-height:430px;background:linear-gradient(#0008,#0008),url('https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=1400') center/cover;display:flex;align-items:center;justify-content:center;text-align:center;color:white;padding:30px}
-.hero h1{font-size:45px;margin-bottom:15px}
-.hero p{font-size:19px;margin-bottom:25px}
-.btn{display:inline-block;background:#d99a36;color:#241810;padding:13px 25px;border-radius:5px;text-decoration:none;font-weight:bold}
-section{padding:65px 8%;text-align:center}
-h2{font-size:32px;margin-bottom:25px;color:#603b20}
-.menu{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:25px}
-.food{background:white;border-radius:12px;overflow:hidden;box-shadow:0 3px 15px #0002;padding-bottom:20px}
+body{font-family:Arial,sans-serif;background:#111;color:white}
+header{background:#090909;padding:20px 6%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:15px;border-bottom:2px solid #c69b50}
+.logo{font-size:25px;color:#d6ad60;font-weight:bold}
+nav a{color:white;text-decoration:none;margin:8px;font-size:13px}
+nav a:hover{color:#d6ad60}
+.hero{min-height:470px;background:linear-gradient(#0008,#0009),url('https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=1200') center/cover;display:flex;align-items:center;padding:8%}
+.hero h1{font-size:clamp(38px,7vw,65px);margin:15px 0}
+.hero p{line-height:1.8;margin-bottom:25px}
+.btn{display:inline-block;background:#d6ad60;color:#111;padding:13px 24px;text-decoration:none;font-weight:bold;border-radius:4px}
+section{padding:65px 7%;text-align:center}
+h2{font-size:34px;color:#d6ad60;margin-bottom:20px}
+.menu{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:22px;margin-top:30px}
+.food{background:#202020;border:1px solid #57452a;border-radius:8px;overflow:hidden;padding-bottom:20px}
 .food img{width:100%;height:190px;object-fit:cover}
 .food h3{margin:15px}
-.food p{color:#a36b24;font-weight:bold}
-.about{background:#f1e6d8;line-height:1.8}
-.contact p{margin:12px}
-footer{background:#241810;color:white;padding:25px;text-align:center}
+.price{color:#d6ad60;font-weight:bold}
+.about{background:#1c1a16;line-height:1.9;color:#ddd}
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px}
+.gallery img{width:100%;height:190px;object-fit:cover;border-radius:6px}
+.contact{background:#1c1a16;line-height:2}
+footer{background:#080808;text-align:center;padding:25px;color:#aaa}
 @media(max-width:600px){
 header{justify-content:center}
 nav{text-align:center}
 nav a{display:inline-block;margin:7px}
-.hero h1{font-size:32px}
+.hero{min-height:420px}
 }
 </style>
 </head>
 <body>
 
 <header>
-<h1 class="logo">Jannat Restaurant</h1>
+<div class="logo">JANNAT RESTAURANT</div>
 <nav>
 <a href="#home">Home</a>
 <a href="#menu">Menu</a>
 <a href="#about">About</a>
+<a href="#gallery">Gallery</a>
 <a href="#contact">Contact</a>
 </nav>
 </header>
 
 <div class="hero" id="home">
 <div>
-<h1>Welcome to Jannat Restaurant</h1>
-<p>Delicious Food, Beautiful Moments</p>
-<a href="#menu" class="btn">Explore Our Menu</a>
+<p style="color:#d6ad60">WELCOME TO JANNAT</p>
+<h1>Delicious Food<br>Beautiful Moments</h1>
+<p>Experience unforgettable taste and quality food with us.</p>
+<a href="#menu" class="btn">Explore Menu</a>
 </div>
 </div>
 
 <section id="menu">
 <h2>Our Special Menu</h2>
+<p>Fresh food, amazing flavours!</p>
 <div class="menu">
+
 <div class="food">
-<img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=600" alt="Burger">
-<h3>Special Burger</h3><p>Rs. 650</p>
+<img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=500" alt="Burger">
+<h3>Special Burger</h3>
+<p class="price">Rs. 650</p>
 </div>
+
 <div class="food">
-<img src="https://images.unsplash.com/photo-1571407970349-bc81e7e96d47?w=600" alt="Pizza">
-<h3>Cheese Pizza</h3><p>Rs. 1200</p>
+<img src="https://images.unsplash.com/photo-1571407970349-bc81e7e96d47?w=500" alt="Pizza">
+<h3>Cheese Pizza</h3>
+<p class="price">Rs. 1200</p>
 </div>
+
 <div class="food">
-<img src="https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?w=600" alt="Chicken Karahi">
-<h3>Chicken Karahi</h3><p>Rs. 1800</p>
+<img src="https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?w=500" alt="Karahi">
+<h3>Chicken Karahi</h3>
+<p class="price">Rs. 1800</p>
 </div>
+
 <div class="food">
-<img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=600" alt="BBQ">
-<h3>Special BBQ</h3><p>Rs. 1500</p>
+<img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=500" alt="BBQ">
+<h3>Special BBQ</h3>
+<p class="price">Rs. 1500</p>
 </div>
+
 </div>
 </section>
 
 <section class="about" id="about">
-<h2>About Our Restaurant</h2>
-<p>Welcome to Jannat Restaurant! We serve delicious food made with fresh ingredients. Our mission is to make every meal special for our customers.</p>
+<h2>About Jannat</h2>
+<p>Welcome to Jannat Restaurant. We believe great food brings people together. Our chefs prepare delicious meals with fresh ingredients and care. Visit us for a wonderful dining experience.</p>
+</section>
+
+<section id="gallery">
+<h2>Our Gallery</h2>
+<div class="gallery">
+<img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=500" alt="Restaurant">
+<img src="https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?w=500" alt="Food">
+<img src="https://images.unsplash.com/photo-1547592180-85f173990554?w=500" alt="Dish">
+</div>
 </section>
 
 <section class="contact" id="contact">
 <h2>Contact Us</h2>
-<p>Visit Jannat Restaurant and enjoy delicious food.</p>
 <p>Location: Rawalpindi, Pakistan</p>
 <p>Phone: 0300-1234567</p>
+<p>Opening Hours: 12 PM - 11 PM</p>
 <a class="btn" href="https://wa.me/923001234567">Order on WhatsApp</a>
 </section>
 
@@ -95,4 +118,5 @@ nav a{display:inline-block;margin:7px}
 
 </body>
 </html>
+
 
